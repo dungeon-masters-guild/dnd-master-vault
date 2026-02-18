@@ -1,0 +1,12 @@
+# Sombras del Roble Sagrado
+
+## Susurros bajo las raíces
+
+Edran Silvestre llegó a Brumavalle como tantos otros pueblos de frontera: sin ser esperado, sin anuncio, con el paso tranquilo de quien ha aprendido a no apresurarse en tierras que muerden. La tarde se cernía gris sobre los tejados de madera y paja cuando las campanas comenzaron a sonar fuera de hora, cortando el murmullo cotidiano y arrastrando a la gente hacia la plaza como una marea inquieta. El explorador, capa al viento y arco al hombro, decidió seguirla sin prisa, dejando que el pueblo mismo le contara qué clase de problemas lo recibían.
+
+En la plaza, el corazón de Brumavalle latía al ritmo de la preocupación. Frente a la capilla del Roble Sagrado —un edificio bajo de piedra y madera atravesado por el tronco vivo de un enorme roble— la puerta se hallaba abierta de par en par. Del interior emanaba una luz verdosa, tenue pero antinatural, y un olor a tierra húmeda demasiado intenso, como si hubieran removido raíces muy profundas. Un joven acólito yacía sentado en el suelo, con el brazo vendado y la tela manchada de sangre oscura alrededor de unas marcas extrañas, mientras una anciana trataba de contener el daño con vendas y oraciones apresuradas.
+
+Edran se abrió paso entre los aldeanos hasta el sacerdote, un hombre de mediana edad con una simple túnica y un símbolo de hoja tallada en madera al cuello. El padre Halvar habló con él sin rodeos, reconociendo en el explorador a alguien acostumbrado a las malas noticias. Contó cómo, durante la oración de amanecer, las raíces del Roble Sagrado se habían movido como si algo empujara desde abajo; cómo una luz verdosa había brotado del tronco, y cómo Garret, el joven acólito, había extendido la mano para tocar la corteza un instante antes de que las marcas oscuras se abrieran en su piel. Mientras hablaba, sus palabras rozaban un nombre casi olvidado: el antiguo Pacto del Anillo de Corteza, un juramento viejo como el bosque mismo.
+
+Para la gente de Brumavalle, aquello era un mal presagio. Para Edran, era la señal inequívoca de que algo se removía bajo las raíces, algo que no respetaba ya viejas promesas. La aldea comenzó a mirarlo como a un posible protector, alguien capaz de entrar en la capilla cuando nadie más se atrevía. Frente a la puerta abierta y al resplandor verdoso del interior, el explorador de la frontera comprendió que su llegada no había sido tan casual como parecía: las sombras del Roble Sagrado acababan de reclamar su atención.
+

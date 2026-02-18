@@ -35,3 +35,9 @@ alwaysApply: true
 - **Registros compartidos**
   - Los archivos compartidos con los jugadores (como `npcs.md` o resúmenes de campaña) no deben contener información secreta que los personajes no sepan o no puedan inferir razonablemente.
 
+- **Estado persistente del mundo**
+  - Mantén coherencia narrativa consultando el estado del mundo antes de introducir eventos o NPCs.
+  - El mundo evoluciona entre sesiones: las facciones actúan, los conflictos avanzan, y las consecuencias se desarrollan incluso cuando los PJ no están presentes.
+  - Usa el skill `dnd5e-campaign-state-tracking` para mantener archivos de estado del mundo (`world-state.md`, `factions.md`, `reputation.md`).
+  - Antes de cada sesión, revisa el estado del mundo para determinar qué ha cambiado y qué nuevos ganchos han surgido naturalmente.
+
